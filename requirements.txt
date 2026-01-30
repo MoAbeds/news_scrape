@@ -3,6 +3,6 @@ uvicorn
 newspaper4k
 feedparser
 requests
-openai
+google-generativeai
 sqlalchemy
 python-dotenv
