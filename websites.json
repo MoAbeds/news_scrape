@@ -1,0 +1,32 @@
+[
+    {
+        "name": "TechCrunch AI",
+        "rss_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "tag": "News"
+    },
+    {
+        "name": "YCombinator Hacker News",
+        "url": "https://news.ycombinator.com/",
+        "tag": "Community"
+    },
+    {
+        "name": "XDA Developers",
+        "rss_url": "https://www.xda-developers.com/feed/",
+        "tag": "Dev & Mobile"
+    },
+    {
+        "name": "MarkTechPost",
+        "rss_url": "https://www.marktechpost.com/feed/",
+        "tag": "AI Research"
+    },
+    {
+        "name": "Geeky Gadgets",
+        "rss_url": "https://www.geeky-gadgets.com/feed/",
+        "tag": "Hardware"
+    },
+    {
+        "name": "Hugging Face Papers",
+        "url": "https://huggingface.co/papers",
+        "tag": "AI Papers"
+    }
+]

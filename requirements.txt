@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+newspaper4k
+feedparser
+requests
+openai
+sqlalchemy
+python-dotenv
